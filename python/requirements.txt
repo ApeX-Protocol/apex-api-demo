@@ -1,0 +1,6 @@
+
+eth-account==0.10.0
+requests>=2.31,<3
+simplejson==3.20.1
+# 可选：如 demo 里没用到就不装
+# pycryptodome==3.20.0

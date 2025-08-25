@@ -1,0 +1,19 @@
+{
+  "name": "zklink-onboarding-batch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "axios": "^1.9.0",
+    "bn.js": "^4.12.2",
+    "ethers": "^5.8.0",
+    "js-sha256": "^0.11.1"
+  }
+}
